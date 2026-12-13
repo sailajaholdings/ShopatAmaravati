@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Environment & secrets (never commit credentials)
+.env
+.env.*
+*.pem
+*.key
+
+# Python cache
+scripts/__pycache__/
+*.pyc
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp

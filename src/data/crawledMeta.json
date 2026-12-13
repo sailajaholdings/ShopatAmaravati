@@ -1,0 +1,330 @@
+{
+  "crawledAt": "2026-12-13T12:46:26.119561+00:00",
+  "portalsChecked": 15,
+  "portals": [
+    {
+      "id": "apcrda",
+      "name": "APCRDA",
+      "url": "https://crda.ap.gov.in/",
+      "status": 200,
+      "finalUrl": "https://crda.ap.gov.in/apcrdav2/views/home.aspx",
+      "title": "AP CRDA",
+      "description": "",
+      "sampleLinksCount": 40,
+      "reachable": true,
+      "tlsVerified": true
+    },
+    {
+      "id": "apcrda-works",
+      "name": "APCRDA Works Dashboard",
+      "url": "https://works.apcrda.org/",
+      "status": 200,
+      "finalUrl": "https://works.apcrda.org/",
+      "title": "",
+      "description": "",
+      "sampleLinksCount": 16,
+      "reachable": true,
+      "tlsVerified": true
+    },
+    {
+      "id": "aprera",
+      "name": "AP RERA",
+      "url": "https://rera.ap.gov.in/",
+      "status": 200,
+      "finalUrl": "https://rera.ap.gov.in/RERA/Views/Home.aspx",
+      "title": "APRERA APRERA",
+      "description": "APRERA",
+      "sampleLinksCount": 40,
+      "reachable": true,
+      "tlsVerified": true
+    },
+    {
+      "id": "apdpms",
+      "name": "APDPMS",
+      "url": "https://apdpms.ap.gov.in/",
+      "status": 200,
+      "finalUrl": "https://portal.apdpms.ap.gov.in/",
+      "title": "CivitPERMIT - Managing entire Building Permit process",
+      "description": "Softtech",
+      "sampleLinksCount": 0,
+      "reachable": true,
+      "tlsVerified": true
+    },
+    {
+      "id": "meebhoomi",
+      "name": "Meebhoomi",
+      "url": "https://meebhoomi.ap.gov.in/",
+      "status": 200,
+      "finalUrl": "https://meebhoomi.ap.gov.in/",
+      "title": "AP Land Records | Mee Bhoomi | Adangal, 1B, Survey Number & LP Map",
+      "description": "Meebhoomi,Mee Bhoomi is the official portal of Andhra Pradesh. Access Adangal, 1B, village maps, survey numbers, and owner details.",
+      "sampleLinksCount": 9,
+      "reachable": true,
+      "tlsVerified": true
+    },
+    {
+      "id": "igrs",
+      "name": "IGRS AP Registration",
+      "url": "https://registration.ap.gov.in/",
+      "status": 200,
+      "finalUrl": "https://registration.ap.gov.in/igrs",
+      "title": "IGRS - Andhra Pradesh",
+      "description": "IGRS",
+      "sampleLinksCount": 40,
+      "reachable": true,
+      "tlsVerified": true
+    },
+    {
+      "id": "singledesk",
+      "name": "AP Single Desk / Industries",
+      "url": "https://www.apindustries.gov.in/",
+      "status": 200,
+      "finalUrl": "https://www.apindustries.gov.in/",
+      "title": "",
+      "description": "",
+      "sampleLinksCount": 0,
+      "reachable": true,
+      "tlsVerified": false
+    },
+    {
+      "id": "appcb",
+      "name": "AP Pollution Control Board",
+      "url": "https://pcb.ap.gov.in/",
+      "status": 200,
+      "finalUrl": "https://pcb.ap.gov.in/",
+      "title": "APPCB",
+      "description": "",
+      "sampleLinksCount": 40,
+      "reachable": true,
+      "tlsVerified": true
+    },
+    {
+      "id": "apfire",
+      "name": "AP Fire Services",
+      "url": "https://fireservices.ap.gov.in/",
+      "status": 200,
+      "finalUrl": "https://fireservices.ap.gov.in/",
+      "title": "AP Fire Services | Disaster response and Fire services Department",
+      "description": "",
+      "sampleLinksCount": 40,
+      "reachable": true,
+      "tlsVerified": true
+    },
+    {
+      "id": "grama",
+      "name": "Grama / Ward Sachivalayam",
+      "url": "https://gramawardsachivalayam.ap.gov.in/",
+      "status": null,
+      "reachable": false,
+      "error": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": "apufidc",
+      "name": "APUFIDC",
+      "url": "https://apufidc.ap.gov.in/",
+      "status": null,
+      "reachable": false,
+      "error": "[Errno 8] nodename nor servname provided, or not known"
+    },
+    {
+      "id": "eproc",
+      "name": "AP e-Procurement",
+      "url": "https://tender.apeprocurement.gov.in/",
+      "status": 200,
+      "finalUrl": "https://tender.apeprocurement.gov.in/",
+      "title": "",
+      "description": "",
+      "sampleLinksCount": 0,
+      "reachable": true,
+      "tlsVerified": true
+    },
+    {
+      "id": "aptourism",
+      "name": "AP Tourism",
+      "url": "https://tourism.ap.gov.in/",
+      "status": 200,
+      "finalUrl": "https://tourism.ap.gov.in/",
+      "title": "Welcome to Official Website of Andhra Pradesh Tourism Corporation",
+      "description": "",
+      "sampleLinksCount": 0,
+      "reachable": true,
+      "tlsVerified": false
+    },
+    {
+      "id": "asi",
+      "name": "Archaeological Survey of India",
+      "url": "https://asi.nic.in/",
+      "status": 200,
+      "finalUrl": "https://asi.nic.in/",
+      "title": "Archaeological Survey of India",
+      "description": "",
+      "sampleLinksCount": 40,
+      "reachable": true,
+      "tlsVerified": false
+    },
+    {
+      "id": "incredibleindia",
+      "name": "Incredible India",
+      "url": "https://www.incredibleindia.gov.in/",
+      "status": 200,
+      "finalUrl": "https://www.incredibleindia.gov.in/en",
+      "title": "Discover Incredible India: Travel Guide & Tourism Info | Incredible India",
+      "description": "Experience the vibrant culture and scenic beauty of India. Plan your trip with Incredible India & explore tourist destinations, cultural events, festivals, and more.",
+      "sampleLinksCount": 40,
+      "reachable": true,
+      "tlsVerified": true
+    }
+  ],
+  "heritageWiki": {
+    "Emblem_of_Andhra_Pradesh": {
+      "slug": "Emblem_of_Andhra_Pradesh",
+      "title": "Emblem of Andhra Pradesh",
+      "description": "Indian state seal",
+      "extract": "The Emblem of Andhra Pradesh serves as the official state emblem of the Indian state of Andhra Pradesh.",
+      "url": "https://en.wikipedia.org/wiki/Emblem_of_Andhra_Pradesh",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Emblem_of_Andhra_Pradesh.svg/330px-Emblem_of_Andhra_Pradesh.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": null
+    },
+    "Amaravati_Stupa": {
+      "slug": "Amaravati_Stupa",
+      "title": "Amaravati Stupa",
+      "description": "Ancient Buddhist site in Andhra Pradesh, India",
+      "extract": "Amarāvati Stupa is a ruined Buddhist stūpa at the village of Amaravathi, Palnadu district, Andhra Pradesh, India, probably built in phases between the third century BCE and about 250 CE. It was enlarged and new sculptures replaced the earlier ones, beginning in about 50 CE. The site is under the protection of the Archaeological Survey of India, and includes the stūpa itself and the Archaeological Museum.",
+      "url": "https://en.wikipedia.org/wiki/Amaravati_Stupa",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/British_Museum_Asia_14.jpg/330px-British_Museum_Asia_14.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 16.5753,
+        "lon": 80.358
+      }
+    },
+    "Amaravati,_Andhra_Pradesh": {
+      "slug": "Amaravati,_Andhra_Pradesh",
+      "title": "Amaravati",
+      "description": "Capital of Andhra Pradesh, India",
+      "extract": "Amaravati is the capital city of the Indian state of Andhra Pradesh. It is located in Guntur district on the southern bank of the Krishna River, 2 kilometres (1.2 mi) southwest of Vijayawada, 15 kilometres northwest of Guntur. The city derives its name from the nearby historic site of Amaravati, which served as the capital of the Satavahana Empire nearly two thousand years ago.",
+      "url": "https://en.wikipedia.org/wiki/Amaravati",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Highcourt_of_AP.jpg/330px-Highcourt_of_AP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 16.5131,
+        "lon": 80.5165
+      }
+    },
+    "Undavalli_Caves": {
+      "slug": "Undavalli_Caves",
+      "title": "Undavalli Caves",
+      "description": "Rock-cut cave temples in India",
+      "extract": "The Undavalli Caves are monolithic Indian rock-cut architecture, located in Guntur district in the Indian state of Andhra Pradesh. The caves are located south west of Vijayawada. They were carved out of solid sandstone hills in the 4th–5th centuries CE, primarily during the Vishnukundina dynasty era. It is one of the centrally protected Monuments of National Importance.",
+      "url": "https://en.wikipedia.org/wiki/Undavalli_Caves",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Undavalli_Caves%2C_Vijayawada%2C_Guntur%2C_Andhra_Pradesh%2C_India_%282018%29_1.jpg/330px-Undavalli_Caves%2C_Vijayawada%2C_Guntur%2C_Andhra_Pradesh%2C_India_%282018%29_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 16.49687,
+        "lon": 80.58178
+      }
+    },
+    "Kondapalli_Fort": {
+      "slug": "Kondapalli_Fort",
+      "title": "Kondapalli Fort",
+      "description": "Fort in Andhra Pradesh, India",
+      "extract": "Kondapalli Fort, also locally known as Kondapalli Kota and Kondapalli Quilla, lies to the west of Kondapalli in Ibrahimpatnam mandal of NTR district in Andhra Pradesh, India was built by Prolaya Vema Reddy of Reddi Kingdom during the 14th century CE. It was initially built as a leisure place and business center and later served as a military training base for the British rulers. According to some other historians it was built in 1360 CE by Anna Vema Reddy after he captured Kondapalli from Mudigonda Chalukyas, the fort has been home to several dynasties, from the Reddi rulers Gajapati dynasty to the Nizam Nawabs, and then the East India Company.",
+      "url": "https://en.wikipedia.org/wiki/Kondapalli_Fort",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Vijayawada-Kondapalli_Quilla.jpg/330px-Vijayawada-Kondapalli_Quilla.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 16.625283,
+        "lon": 80.530667
+      }
+    },
+    "Araku_Valley": {
+      "slug": "Araku_Valley",
+      "title": "Araku Valley",
+      "description": "Hill Station in Andhra Pradesh, India",
+      "extract": "Araku Valley is a hill station in the Alluri Sitharama Raju district of Andhra Pradesh, India, located 111 km from Visakhapatnam.",
+      "url": "https://en.wikipedia.org/wiki/Araku_Valley",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Araku-valley.jpg/330px-Araku-valley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 18.3333,
+        "lon": 82.8667
+      }
+    },
+    "Borra_Caves": {
+      "slug": "Borra_Caves",
+      "title": "Borra Caves",
+      "description": "Place in Andhra Pradesh, India",
+      "extract": "Borra Caves are a limestone cave system in Ananthagiri hills of the Araku Valley in Alluri Sitharama Raju district, Andhra Pradesh. They feature extensive karst formations, including stalactites, stalagmites, and other speleothems.",
+      "url": "https://en.wikipedia.org/wiki/Borra_Caves",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Borra_caves%2C_Viskhapatnam.jpg/330px-Borra_caves%2C_Viskhapatnam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 18.16666667,
+        "lon": 83
+      }
+    },
+    "Gandikota": {
+      "slug": "Gandikota",
+      "title": "Gandikota",
+      "description": "Place in Andhra Pradesh, India",
+      "extract": "Gandikota is a village and historical fort on the right bank of the Penna river, 15 km from Jammalamadugu in Kadapa district, Andhra Pradesh, India. The fort was the centre of power for various dynasties, such as the Kalyani Chalukyas, Pemmasani Nayakas, and the Golconda Sultanate. Initially, a sand fort was constructed by Kaka Raja, a vassal of the Kalyani Chalukya rulers. The village transformed into a major fortified settlement with the rise of the Pemmasani Nayakas. Later, various additions reflecting Islamic architectural styles were made during the period of Muslim rule. The fort is a centrally protected monument of Archaeological Survey of India (ASI).",
+      "url": "https://en.wikipedia.org/wiki/Gandikota",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Indian_Grand_Canyon_Sudhakar_Bichali.jpg/330px-Indian_Grand_Canyon_Sudhakar_Bichali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 14.81472222,
+        "lon": 78.28666667
+      }
+    },
+    "Lepakshi": {
+      "slug": "Lepakshi",
+      "title": "Lepakshi",
+      "description": "Village in Andhra Pradesh, India",
+      "extract": "Lepakshi is a village in the Sri Sathya Sai district of Andhra Pradesh, India. It is situated15 km eastward of Hindupur, 82 km westward of Kadiri and 120 km (75 mi) north of Bangalore. The Veerabhadra Temple is located in the village.",
+      "url": "https://en.wikipedia.org/wiki/Lepakshi",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Front_side_of_Veerabhadra_Temple%2C_Lepakshi.jpg/330px-Front_side_of_Veerabhadra_Temple%2C_Lepakshi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 13.81,
+        "lon": 77.6
+      }
+    },
+    "Srisailam": {
+      "slug": "Srisailam",
+      "title": "Srisailam",
+      "description": "Census Town in Andhra Pradesh, India",
+      "extract": "Srisailam is a census town in Nandyal district of the Indian state of Andhra Pradesh. It is the mandal headquarters of Srisailam mandal in Atmakur revenue division. It is located about 160 kilometres (99 mi) from the district headquarters Nandyal, 80 kms (49.71mi) from Markapur,180 kilometres (112 mi) from Kurnool,198 kilometres (123 mi) from Nalgonda, 231 kilometres (144 mi) from Hyderabad and 264 kilometres (164 mi) from Vijayawada. The town is famous for the Mallikarjuna Jyotirlinga Temple and is one of the holy pilgrimage sites for the Shaivism and Shaktism sects of Hinduism. The town is classified as both a Jyotirlinga and a Shakta pitha.",
+      "url": "https://en.wikipedia.org/wiki/Srisailam",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Srisailam.jpg/330px-Srisailam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 16.0833,
+        "lon": 78.8667
+      }
+    },
+    "Tirupati": {
+      "slug": "Tirupati",
+      "title": "Tirupati",
+      "description": "City in Andhra Pradesh, India",
+      "extract": "Tirupati is a city in the Indian state of Andhra Pradesh and serves as the administrative headquarters of Tirupati district. It is known for its significant religious and cultural heritage, being home to the renowned Tirumala Venkateswara Temple, a major Hindu pilgrimage site, as well as other historic temples. The temple is one of the eight Svayam Vyakta Kshetras dedicated to the deity Vishnu. Tirupati is situated 150 km from Chennai, 250 km from Bangalore, and 416 km from Vijayawada.",
+      "url": "https://en.wikipedia.org/wiki/Tirupati",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/330px-Tirumala_090615.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 13.6355,
+        "lon": 79.4236
+      }
+    },
+    "Visakhapatnam": {
+      "slug": "Visakhapatnam",
+      "title": "Visakhapatnam",
+      "description": "Metropolis in Andhra Pradesh, India",
+      "extract": "Visakhapatnam is the largest and most populous city in the Indian state of Andhra Pradesh. It is between the Eastern Ghats and the coast of the Bay of Bengal. It is the second largest city on the east coast of India after Chennai, and the fourth largest in South India. It is one of the four smart cities of Andhra Pradesh selected under the Smart Cities Mission and is the headquarters of Visakhapatnam district. Vizag is popularly known as shipbuilding capital of India due to presence of multiple shipyards such as Hindustan Shipyard, Naval Dockyard and being the central naval command of the east coast. As the economic hub of Andhra Pradesh, the city hosts diversified economy with the presence of heavy industries, ports, logistics, pharmaceuticals, medtech, biotechnology, energy production, tourism, textiles, R&D and a growing information technology and financial technology center. It is also described as the City of Destiny and the Jewel of the East Coast.",
+      "url": "https://en.wikipedia.org/wiki/Visakhapatnam",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/What_is_Shipyard.jpg/330px-What_is_Shipyard.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": {
+        "lat": 17.69388889,
+        "lon": 83.29222222
+      }
+    },
+    "Papikonda_National_Park": {
+      "slug": "Papikonda_National_Park",
+      "title": "Papikonda National Park",
+      "description": "National park in Andhra Pradesh, India",
+      "extract": "Papikonda National Park is a national park in India, located near Rajamahendravaram in the Papi Hills of the Polavaram and Eluru districts of Andhra Pradesh, and covering an area of 1,012.86 km2 (391.07 mi2). It is an Important Bird and Biodiversity Area and home to some endangered species of flora and fauna. No part of Papikonda remains outside East and West Godavari districts after 2014 and the construction of Polavaram Dam.",
+      "url": "https://en.wikipedia.org/wiki/Papikonda_National_Park",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Papikondalu_view_16.jpg/330px-Papikondalu_view_16.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "coordinates": null
+    }
+  }
+}
